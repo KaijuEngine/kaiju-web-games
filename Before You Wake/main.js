@@ -23,7 +23,7 @@ globalThis.kaijuWebDeviceLost = info => {
 };
 
 async function download(name, advance) {
-    const response = await fetch(name + "?v=1510ebdf6ad3edfd", { signal: controller.signal });
+    const response = await fetch(name + "?v=e793120b30419968", { signal: controller.signal });
     if (!response.ok) throw new Error(name + " (HTTP " + response.status + ")");
     // Static hosts can serve the gzip file directly or apply Content-Encoding.
     const decoded = response.headers.get("Content-Encoding") === "gzip"
